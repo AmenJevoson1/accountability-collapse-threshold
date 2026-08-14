@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "Accountability Collapse Threshold: An Experimental Framework for Testing Whether Recursive Delegation Depth Independently Affects the Reliability of Originating-Subject Identification in Multi-Agent AI Systems"
+message: "If you use this work, please cite it using these metadata."
+type: article
+authors:
+  - given-names: Amen
+    family-names: Jevoson
+version: "0.2"
+date-released: "2026-08-13"
+keywords:
+  - AI accountability
+  - recursive delegation
+  - provenance
+  - multi-agent systems
+  - responsibility attribution
+  - originating subject
+  - delegation depth
+  - accountability collapse
+  - experimental design
+  - agent identity
+  - attribution complexity
+  - change-point analysis
+license: MIT
+repository-code: "https://github.com/amenjevoson/accountability-collapse-threshold"
+url: "https://github.com/amenjevoson/accountability-collapse-threshold"
+abstract: "A research manuscript proposing a controlled experiment to test whether recursive delegation depth independently affects the reliability of identifying the originating subject of an agent action in multi-agent AI systems, under conditions of complete and verifiable provenance. No empirical results have been collected. This is a pre-registration-ready draft."
+preferred-citation:
+  type: article
+  title: "Accountability Collapse Threshold: An Experimental Framework for Testing Whether Recursive Delegation Depth Independently Affects the Reliability of Originating-Subject Identification in Multi-Agent AI Systems"
+  authors:
+    - given-names: Amen
+      family-names: Jevoson
+  year: 2026
+  version: "0.2"
+  note: "Pre-registration-ready draft. No empirical results collected."

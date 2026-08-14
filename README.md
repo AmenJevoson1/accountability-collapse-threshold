@@ -81,7 +81,7 @@ Claims in the manuscript are intended to be distinguished from hypotheses and co
 
 If you reference this work, please cite it as:
 
-> Jevoson, A. (2026). *Accountability Collapse Threshold: An Experimental Framework for Testing Whether Recursive Delegation Depth Independently Affects the Reliability of Originating-Subject Identification in Multi-Agent AI Systems* (Version V0.2) [Research manuscript]. GitHub. https://github.com/amenjevoson/accountability-collapse-threshold
+> Jevoson, A. (2026). *Accountability Collapse Threshold: An Experimental Framework for Testing Whether Recursive Delegation Depth Independently Affects the Reliability of Originating-Subject Identification in Multi-Agent AI Systems* (Version V0.2) [Research manuscript]. GitHub. https://github.com/AmenJevoson1/accountability-collapse-threshold
 
 Or use the "Cite this repository" button on GitHub (generated from `CITATION.cff`).
 

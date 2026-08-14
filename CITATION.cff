@@ -21,8 +21,8 @@ keywords:
   - attribution complexity
   - change-point analysis
 license: MIT
-repository-code: "https://github.com/amenjevoson/accountability-collapse-threshold"
-url: "https://github.com/amenjevoson/accountability-collapse-threshold"
+repository-code: "https://github.com/AmenJevoson1/accountability-collapse-threshold"
+url: "https://github.com/AmenJevoson1/accountability-collapse-threshold"
 abstract: "A research manuscript proposing a controlled experiment to test whether recursive delegation depth independently affects the reliability of identifying the originating subject of an agent action in multi-agent AI systems, under conditions of complete and verifiable provenance. No empirical results have been collected. This is a pre-registration-ready draft."
 preferred-citation:
   type: article

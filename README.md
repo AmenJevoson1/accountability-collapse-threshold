@@ -12,6 +12,16 @@
 
 ---
 
+## Abstract
+
+As AI systems increasingly delegate tasks to other AI systems in recursive chains, identifying who originated an action becomes harder. Existing literature attributes this to information loss: records become incomplete as chains grow. This manuscript proposes a controlled experiment to test whether delegation depth itself, independent of information loss, reduces the reliability of originating-subject identification. A critical isolation condition holds provenance complete across all depths, isolating structural chaining from record degradation. The work introduces a proposed operational definition of the Accountability Collapse Threshold (ACT), a pre-registration-ready statistical analysis plan, and explicit falsification criteria.
+
+## Core Research Question
+
+Does the depth of recursive agent-to-agent delegation, as a structural variable, independently reduce the reliability of identifying the originating subject of an action, even when all provenance information is complete and verifiable?
+
+---
+
 ## What This Is
 
 This repository contains a research manuscript that proposes a controlled experiment to test whether the depth of recursive agent-to-agent delegation, as a structural variable, independently reduces the reliability of identifying who originated an action, even when all provenance information is complete and verifiable.
@@ -43,6 +53,8 @@ The manuscript proposes:
 - **Pre-registration:** Protocol drafted but not yet submitted to OSF or AsPredicted
 - **Replication materials:** Not applicable (no experiment conducted)
 
+See [RESEARCH_STATUS.md](RESEARCH_STATUS.md) for the full status statement.
+
 ## Research Integrity Note
 
 The reference list underwent a dedicated audit before public release. Three references in V0.1 contained fabricated author names and were corrected in V0.2:
@@ -69,11 +81,13 @@ Claims in the manuscript are intended to be distinguished from hypotheses and co
 
 | File | Description |
 |---|---|
-| `MANUSCRIPT.pdf` | The V0.2 manuscript (PDF) |
+| `MANUSCRIPT.pdf` | The V0.2 manuscript (PDF, 25 pages) |
 | `MANUSCRIPT.md` | The V0.2 manuscript (Markdown source) |
+| `RESEARCH_STATUS.md` | Current epistemic status, what is and is not claimed |
 | `REFERENCE_AUDIT_V0.2.md` | Full citation verification table for all 22 references |
 | `CHANGELOG.md` | Version history from V0.1 to V0.2 |
-| `CITATION.cff` | Citation metadata (GitHub "Cite this repository") |
+| `CITATION.cff` | Machine-readable citation metadata (GitHub "Cite this repository") |
+| `CITATION.md` | Human-readable citation instructions (APA, BibTeX) |
 | `LICENSE` | MIT License |
 | `supplementary/` | Supporting documents: claim-evidence map, preregistration materials, research roadmap, V0.1 manuscript |
 
@@ -83,7 +97,7 @@ If you reference this work, please cite it as:
 
 > Jevoson, A. (2026). *Accountability Collapse Threshold: An Experimental Framework for Testing Whether Recursive Delegation Depth Independently Affects the Reliability of Originating-Subject Identification in Multi-Agent AI Systems* (Version V0.2) [Research manuscript]. GitHub. https://github.com/AmenJevoson1/accountability-collapse-threshold
 
-Or use the "Cite this repository" button on GitHub (generated from `CITATION.cff`).
+Or use the "Cite this repository" button on GitHub (generated from `CITATION.cff`). Full citation instructions, including BibTeX, are in [CITATION.md](CITATION.md).
 
 ## Keywords
 
